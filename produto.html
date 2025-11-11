@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <title>Produto</title>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+             <img class="ms-4" src="imagens/logotipo.png" width="125rem" alt="Logotipo" >
+        </a>
+        <nav class="navbar navbar-expand-lg w-100 p-3">
+            <div class="container-fluid w-100 d-flex justify-content-end">
+                <button class="navbar-toggler me-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon "></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarScroll">
+                <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll w-100 d-flex justify-content-end align-items-end" style="--bs-scroll-height: auto;">
+                    <li class="nav-item mb-2">
+                    <a class="btn btn-outline-light" type="submit" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item ms-3 mb-2">
+                    <a class="btn btn-outline-light" type="submit" href="cadastro.html">Cadastro</a>
+                    </li>
+                    <div class="nav-item ms-3 mb-2">
+                        <button id="AltoConstraste" class="btn btn-outline-warning" onclick="Contraste()">Alto Contraste</button>
+                    </div>
+                    <div class="nav-item ms-3 mb-2">
+                        <button id="AumentarTamFonte" class="btn btn-outline-info" onclick="AumentarTamFonte()">A+</button>
+                    </div>
+                    <div class="nav-item ms-3 mb-2">
+                        <button id="DiminuirTamFonte" class="btn btn-outline-danger" onclick="DiminuirTamFonte()">A-</button>
+                    </div>
+                </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="container py-5">
+        <section class="row">
+            <div class="col-lg-6 col-12 text-center mb-4 mt-4">
+                <img src="imagens/Fone.png" alt="Fone"class="img-fluid" style="max-height: 400px;">
+            </div>
+            <div class="col-lg-6 col-12">
+                <h2 class="fw-bold">Kefine Klean</h2>
+                <p class="fs-5 text-decoration-line-through">R$ 379,90</p>
+                <p class="fs-4 fw-bold text-success">R$ 341,91</p>
+                <p class="text">10% de desconto pagando com Pix</p>
+                <p>12 parcelas de <strong>R$ 141,66</strong>, sem juros</p>
+
+                <h4 class="mt-4">Especificações:</h4>
+                <ul class="list-unstyled">
+                    <li>Estilo: Intra-auricular</li>
+                    <li>Tipo de driver: driver dinâmico</li>
+                    <li>Tamanho do driver: 10 mm</li>
+                    <li>Resposta de frequência: 20 Hz -20K Hz</li>
+                    <li>Sensibilidade: 107 dB +/- 3 dB</li>
+                    <li>Impedância: 32 Ω+/-15%</li>
+                    <li>Comprimento do cabo: 1,2 M +/-0,2 M</li>
+                    <li>Tamanho do plugue: 3,5 mm SE</li>
+                    <br>
+                    <li><strong>GARANTIA: 90 DIAS</strong></li>
+                </ul>
+
+                <button type="button" class="btn btn-primary mt-3 py-3" data-bs-toggle="modal" data-bs-target="#exampleModal">Adicionar ao Carrinho</button>
+                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                        <div class="modal-header">
+                            <h1 class="modal-title fs-5" id="exampleModalLabel">Produto Adicionado no Carrinho</h1>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-footer justify-content-end">
+                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="container-fluid text-center py-4">
+        <div class="row">
+            <div class="col-sm-3 mb-3">
+                <a class="link-footer" href="#" type="submit">Contato</a>
+            </div>
+            <div class="col-sm-3 mb-3">
+                <a class="link-footer" href="#" type="submit">Garantia</a>
+            </div>
+            <div class="col-sm-6">
+                <a class="link-footer" href="#" type="submit">Troca e Devoluções</a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+</html>
